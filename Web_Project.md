@@ -4,8 +4,8 @@
 Team Number - 02
 1. Jagruthi Bobbala - 05
 2. Pujitha Sakhavarapu - 33
-3. Mounika Rachamadugu - 
-4. Pooja Reddy Gopu -
+3. Mounika Rachamadugu - 30
+4. Pooja Reddy Gopu - 16
 
 
 # WEATHER FORECAST APPLICATION

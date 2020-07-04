@@ -56,7 +56,7 @@ HTML, CSS, Typescript
 * Described the workflow of the project by using a flow chart.
 * It clearly explains every step of the weather forecast application.
 
-[[]]
+[[https://github.com/MounikaRachamadugu01/Weather_WebApp/blob/master/Documentation/WorkFlow.png]]
 
 ## Code Spinets:
  
@@ -64,49 +64,49 @@ HTML, CSS, Typescript
 
 * HTML code for weather component - Home page which will include taking inputs from user and displaying the weather forecast based on user interest.
 
-[[]]
+[[https://github.com/MounikaRachamadugu01/Weather_WebApp/blob/master/Documentation/c1.JPG]]
 
 * Below is typescript for weather components where API's calls are made.
 
-[[]]
+[[https://github.com/MounikaRachamadugu01/Weather_WebApp/blob/master/Documentation/c2.JPG]]
 
 * Below is the code for MongoBb connection.
 
-[[]]
+[[https://github.com/MounikaRachamadugu01/Weather_WebApp/blob/master/Documentation/c3.JPG]]
 
 * Below is data base schema for search history.
 
-[[]]
+[[https://github.com/MounikaRachamadugu01/Weather_WebApp/blob/master/Documentation/c4.JPG]]
 
 * Below is typescript code for the API integration.
 
-[[]]
+[[https://github.com/MounikaRachamadugu01/Weather_WebApp/blob/master/Documentation/c5.JPG]]
 
 ## Output Screenshots:
 
 * Home Page screen.
 
-[[]]
+[[https://github.com/MounikaRachamadugu01/Weather_WebApp/blob/master/Documentation/o1.png]]
 
 * Current weather output.
 
-[[]]
+[[https://github.com/MounikaRachamadugu01/Weather_WebApp/blob/master/Documentation/o2.png]]
 
 * Today's Weather forecast output. 
 
-[[]]
+[[https://github.com/MounikaRachamadugu01/Weather_WebApp/blob/master/Documentation/o3.png]]
 
 * Next Three days Weather forecast output.
 
-[[]]
+[[https://github.com/MounikaRachamadugu01/Weather_WebApp/blob/master/Documentation/o4.png]]
 
 * Yesterday's Weather forecast output. 
 
-[[]]
+[[https://github.com/MounikaRachamadugu01/Weather_WebApp/blob/master/Documentation/o5.png]]
 
 * Search History Output.
 
-[[]]
+[[https://github.com/MounikaRachamadugu01/Weather_WebApp/blob/master/Documentation/o6.png]]
 
 ## Conclusion:
 While working on this project we learned HTML5, CSS, Bootstrap, Angular, Typescript and MongoDb etc.
